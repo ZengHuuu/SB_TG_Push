@@ -1,0 +1,15 @@
+# 含 Bot Token 的配置文件（绝对不要提交到 GitHub）
+config.json
+
+# 运行状态与日志
+data/
+*.log
+*.pid
+*.tmp
+*.corrupt.*
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,31 @@
+{
+  "telegram": {
+    "botToken": "",
+    "chatIds": [],
+    "apiBase": "https://api.telegram.org",
+    "disablePreview": false
+  },
+  "feed": {
+    "url": "https://sb.sb/atom.xml",
+    "intervalSec": 60,
+    "timeoutSec": 20,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "filter": {
+    "includeForums": [],
+    "excludeForums": [],
+    "includeKeywords": [],
+    "excludeKeywords": []
+  },
+  "behavior": {
+    "pushExistingOnFirstRun": false,
+    "firstRunPushCount": 0,
+    "summaryMaxLength": 180,
+    "maxAttempts": 8,
+    "stateFile": "data/state.json",
+    "logFile": ""
+  },
+  "app": {
+    "timeZone": "Asia/Shanghai"
+  }
+}
